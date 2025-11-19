@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Estrategia Global - Consenso de Bancos</title>
+    <style>
+        :root {
+            --primary-color: #002F5D;
+            --bg-color: #f0f4f8;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+            --pill-bg: #e9ecef;
+            --pill-border: #ced4da;
+            --ow-color: #228B22;
+            --n-color: #6c757d;
+            --uw-color: #d32f2f;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-top: 8px;
+            font-size: 16px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .section-header img, .section-header .emoji-icon {
+            width: 40px;
+            height: auto;
+            margin-right: 15px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .emoji-icon {
+            font-size: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            box-shadow: none;
+        }
+
+        .section-header h2 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 22px;
+        }
+
+        /* Consensus Bar */
+        .consensus-wrapper {
+            margin-bottom: 20px;
+        }
+
+        .consensus-bar {
+            display: flex;
+            height: 28px;
+            width: 100%;
+            border-radius: 14px;
+            overflow: hidden;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        .bar-segment {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: width 0.3s ease;
+        }
+
+        .bar-ow { background-color: var(--ow-color); }
+        .bar-n { background-color: var(--n-color); }
+        .bar-uw { background-color: var(--uw-color); }
+
+        .consensus-legend {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #555;
+        }
+
+        /* Content Lists */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .column h3 {
+            font-size: 16px;
+            color: #444;
+            border-left: 4px solid transparent;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        .col-opps h3 { border-color: var(--ow-color); color: var(--ow-color); }
+        .col-risks h3 { border-color: var(--uw-color); color: var(--uw-color); }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 0;
+        }
+
+        li .icon {
+            margin-right: 8px;
+            font-size: 1.1em;
+        }
+
+        /* Pills */
+        .pill {
+            display: inline-block;
+            background-color: var(--pill-bg);
+            border: 1px solid var(--pill-border);
+            color: #6c757d;
+            font-size: 11px;
+            padding: 1px 5px;
+            border-radius: 6px;
+            margin-left: 4px;
+            font-weight: 700;
+            vertical-align: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Special Sections */
+        .global-themes {
+            background: linear-gradient(to right, #ffffff, #f8faff);
+            border: 1px solid #e1e4e8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Informe de Estrategia Global</h1>
+        <div class="subtitle">Consolidado de Recomendaciones 2025-2026 • MS | JPM | GS | CITI | BLK | BofA | AMU | DWS</div>
+    </header>
+
+    <div class="card global-themes">
+        <div class="section-header">
+            <div class="emoji-icon">🌐</div>
+            <h2>Temas Globales Transversales</h2>
+        </div>
+        <div class="content-grid">
+            <div class="column col-opps">
+                <h3>Oportunidades Estructurales</h3>
+                <ul>
+                    <li>
+                        <span class="icon">🤖</span>
+                        <strong>Auge de la Inteligencia Artificial:</strong> El ciclo de inversión en IA sigue siendo el motor central de las ganancias corporativas, ampliándose más allá de los fabricantes de chips hacia una mayor eficiencia operativa en otros sectores. <span class="pill">AMU</span> <span class="pill">CITI</span> <span class="pill">BofA</span> <span class="pill">BLK</span> <span class="pill">MS</span>
+                    </li>
+                    <li>
+                        <span class="icon">📉</span>
+                        <strong>Ciclo de Flexibilización:</strong> La política monetaria global se ha vuelto acomodaticia. Los recortes de tasas de la Fed y otros bancos centrales, junto con una inflación controlada, soportan las valoraciones. <span class="pill">JPM</span> <span class="pill">BofA</span> <span class="pill">AMU</span> <span class="pill">CITI</span>
+                    </li>
+                    <li>
+                        <span class="icon">🛫</span>
+                        <strong>Aterrizaje Suave:</strong> El crecimiento económico continúa expandiéndose y el riesgo de recesión inmediata ha disminuido, permitiendo una ampliación del ciclo de ganancias. <span class="pill">JPM</span> <span class="pill">BofA</span> <span class="pill">GS</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="column col-risks">
+                <h3>Riesgos Macro</h3>
+                <ul>
+                    <li>
+                        <span class="icon">⚖️</span>
+                        <strong>Concentración y Valoraciones:</strong> Los mercados están "perfectamente valorados" y el optimismo excesivo sobre el capex de IA genera vulnerabilidad ante cualquier decepción en las ganancias. <span class="pill">AMU</span> <span class="pill">JPM</span>
+                    </li>
+                    <li>
+                        <span class="icon">🗺️</span>
+                        <strong>Geopolítica y Aranceles:</strong> El regreso de las tensiones comerciales y los aranceles a la agenda global genera incertidumbre, especialmente para el sector manufacturero. <span class="pill">CITI</span> <span class="pill">BLK</span> <span class="pill">AMU</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">
+            <img src="https://flagcdn.com/w80/us.png" alt="USA Flag">
+            <h2>Estados Unidos</h2>
+        </div>
+        
+        <div class="consensus-wrapper">
+            <div class="consensus-bar">
+                <div class="bar-segment bar-ow" style="width: 50%;">OW: MS CITI BofA BLK</div>
+                <div class="bar-segment bar-n" style="width: 37.5%;">N: GS JPM DWS</div>
+                <div class="bar-segment bar-uw" style="width: 12.5%;">UW: AMU</div>
+            </div>
+            <div class="consensus-legend">
+                <span><strong>Sobreponderar (4):</strong> MS, CITI, BofA, BLK</span>
+                <span><strong>Neutral (3):</strong> GS, JPM, DWS</span>
+                <span><strong>Infraponderar (1):</strong> AMU</span>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="column col-opps">
+                <h3>Catalizadores Positivos</h3>
+                <ul>
+                    <li>
+                        <span class="icon">🚀</span>
+                        <strong>Productividad y Tecnología:</strong> La adopción de IA y la desregulación conducirán a un auge impulsado por la productividad. Se espera que las ganancias de las "Mag-7" sigan siendo fuertes. <span class="pill">MS</span> <span class="pill">BLK</span> <span class="pill">CITI</span>
+                    </li>
+                    <li>
+                        <span class="icon">💵</span>
+                        <strong>Estímulo Fiscal y Consumo:</strong> Las devoluciones de impuestos y el gasto de capital corporativo incentivado mantendrán el crecimiento. El consumidor se ve apoyado por un mercado laboral que, aunque se enfría, sigue siendo flexible. <span class="pill">MS</span> <span class="pill">BofA</span>
+                    </li>
+                    <li>
+                        <span class="icon">📅</span>
+                        <strong>Estacionalidad Favorable:</strong> Patrones históricos sugieren un fuerte cierre de año (rally navideño) dado el rendimiento sólido hasta octubre. <span class="pill">CITI</span> <span class="pill">BofA</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="column col-risks">
+                <h3>Riesgos Clave</h3>
+                <ul>
+                    <li>
+                        <span class="icon">⚠️</span>
+                        <strong>Valoraciones Exigentes:</strong> El mercado ya descuenta un escenario perfecto. Las valoraciones son altas y el posicionamiento de los inversores es elevado, dejando poco margen de error. <span class="pill">JPM</span> <span class="pill">AMU</span> <span class="pill">DWS</span>
+                    </li>
+                    <li>
+                        <span class="icon">📉</span>
+                        <strong>Debilidad Laboral:</strong> Cualquier señal de desaceleración "desestabilizadora" en el empleo podría descarrilar la narrativa de aterrizaje suave. <span class="pill">JPM</span> <span class="pill">MS</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">
+            <img src="https://flagcdn.com/w80/eu.png" alt="EU Flag">
+            <h2>Eurozona</h2>
+        </div>
+
+        <div class="consensus-wrapper">
+            <div class="consensus-bar">
+                <div class="bar-segment bar-ow" style="width: 37.5%;">OW: AMU DWS JPM</div>
+                <div class="bar-segment bar-n" style="width: 62.5%;">N: BofA BLK CITI GS MS</div>
+            </div>
+            <div class="consensus-legend">
+                <span><strong>Sobreponderar (3):</strong> AMU, DWS, JPM</span>
+                <span><strong>Neutral (5):</strong> BofA, BLK, CITI, GS, MS</span>
+                <span><strong>Infraponderar (0):</strong> -</span>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="column col-opps">
+                <h3>Catalizadores Positivos</h3>
+                <ul>
+                    <li>
+                        <span class="icon">🏷️</span>
+                        <strong>Valoración Atractiva:</strong> Cotiza con descuento respecto a EE.UU. y se acerca a promedios de largo plazo. <span class="pill">AMU</span> <span class="pill">BofA</span>
+                    </li>
+                    <li>
+                        <span class="icon">🏗️</span>
+                        <strong>Impulso Fiscal y Reformas:</strong> Expectativas de estímulo fiscal en Alemania y gasto en defensa e infraestructura en toda la región. <span class="pill">DWS</span> <span class="pill">BofA</span> <span class="pill">JPM</span>
+                    </li>
+                    <li>
+                        <span class="icon">🔄</span>
+                        <strong>Rotación "Goldilocks":</strong> El escenario favorable de EE.UU. podría trasladarse a Europa con nuevos recortes del BCE y recuperación del crédito. <span class="pill">JPM</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="column col-risks">
+                <h3>Riesgos Clave</h3>
+                <ul>
+                    <li>
+                        <span class="icon">🇨🇳</span>
+                        <strong>Competencia China:</strong> El sector manufacturero enfrenta una competencia estructural creciente por parte de China (ej. EVs), amenazando márgenes. <span class="pill">BofA</span> <span class="pill">AMU</span>
+                    </li>
+                    <li>
+                        <span class="icon">⚓</span>
+                        <strong>Dependencia Tecnológica:</strong> La falta de un sector tecnológico fuerte limita el potencial alcista en un mercado dominado por la IA. <span class="pill">CITI</span>
+                    </li>
+                    <li>
+                        <span class="icon">🏭</span>
+                        <strong>Debilidad Macro:</strong> Datos blandos (PMIs) débiles y demanda interna que no termina de arrancar. <span class="pill">AMU</span> <span class="pill">CITI</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">
+            <img src="https://flagcdn.com/w80/gb.png" alt="UK Flag">
+            <h2>Reino Unido</h2>
+        </div>
+
+        <div class="consensus-wrapper">
+            <div class="consensus-bar">
+                <div class="bar-segment bar-ow" style="width: 16%;">OW: AMU</div>
+                <div class="bar-segment bar-n" style="width: 68%;">N: BofA BLK DWS JPM</div>
+                <div class="bar-segment bar-uw" style="width: 16%;">UW: CITI</div>
+            </div>
+            <div class="consensus-legend">
+                <span><strong>Sobreponderar (1):</strong> AMU</span>
+                <span><strong>Neutral (4):</strong> BofA, BLK, DWS, JPM</span>
+                <span><strong>Infraponderar (1):</strong> CITI</span>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="column col-opps">
+                <h3>Catalizadores Positivos</h3>
+                <ul>
+                    <li>
+                        <span class="icon">💰</span>
+                        <strong>Dividendos y Defensa:</strong> Ofrece el mayor rendimiento por dividendo global y actúa como refugio defensivo (bajo beta) en volatilidad. <span class="pill">JPM</span> <span class="pill">AMU</span> <span class="pill">BofA</span>
+                    </li>
+                    <li>
+                        <span class="icon">🏷️</span>
+                        <strong>Descuento Récord:</strong> Las valoraciones están extremadamente bajas, ofreciendo un punto de entrada táctico. <span class="pill">JPM</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="column col-risks">
+                <h3>Riesgos Clave</h3>
+                <ul>
+                    <li>
+                        <span class="icon">🏛️</span>
+                        <strong>Política Fiscal:</strong> El aumento de impuestos corporativos en el presupuesto gubernamental presiona los márgenes. <span class="pill">BofA</span> <span class="pill">BLK</span>
+                    </li>
+                    <li>
+                        <span class="icon">🧱</span>
+                        <strong>Composición Sectorial:</strong> Alta ponderación en "vieja economía" (energía, finanzas) y poca exposición al tema dominante de IA. <span class="pill">CITI</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">
+            <img src="https://flagcdn.com/w80/jp.png" alt="Japan Flag">
+            <h2>Japón</h2>
+        </div>
+
+        <div class="consensus-wrapper">
+            <div class="consensus-bar">
+                <div class="bar-segment bar-ow" style="width: 37.5%;">OW: AMU BofA BLK</div>
+                <div class="bar-segment bar-n" style="width: 62.5%;">N: CITI DWS GS JPM MS</div>
+            </div>
+            <div class="consensus-legend">
+                <span><strong>Sobreponderar (3):</strong> AMU, BofA, BLK</span>
+                <span><strong>Neutral (5):</strong> CITI, DWS, GS, JPM, MS</span>
+                <span><strong>Infraponderar (0):</strong> -</span>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="column col-opps">
+                <h3>Catalizadores Positivos</h3>
+                <ul>
+                    <li>
+                        <span class="icon">📈</span>
+                        <strong>Reformas Corporativas:</strong> La presión de la Bolsa de Tokio está funcionando: recompras de acciones récord y mejora del gobierno corporativo. <span class="pill">JPM</span> <span class="pill">BLK</span> <span class="pill">AMU</span> <span class="pill">MS</span>
+                    </li>
+                    <li>
+                        <span class="icon">💴</span>
+                        <strong>Reflación:</strong> El retorno de la inflación positiva y el crecimiento de salarios apoyan el consumo doméstico y los precios de activos. <span class="pill">BofA</span> <span class="pill">JPM</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="column col-risks">
+                <h3>Riesgos Clave</h3>
+                <ul>
+                    <li>
+                        <span class="icon">💹</span>
+                        <strong>Volatilidad del Yen:</strong> La posible apreciación de la moneda o subidas de tipos del Banco de Japón podrían dañar a los exportadores. <span class="pill">CITI</span> <span class="pill">AMU</span> <span class="pill">DWS</span>
+                    </li>
+                    <li>
+                        <span class="icon">📊</span>
+                        <strong>Valoración Ajustada:</strong> Tras el rally reciente, las valoraciones lucen un poco estrechas y el optimismo fiscal ya podría estar descontado. <span class="pill">JPM</span> <span class="pill">MS</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-header">
+            <div class="emoji-icon">🌏</div>
+            <h2>Mercados Emergentes</h2>
+        </div>
+
+        <div class="consensus-wrapper">
+            <div class="consensus-bar">
+                <div class="bar-segment bar-ow" style="width: 37.5%;">OW: AMU CITI JPM</div>
+                <div class="bar-segment bar-n" style="width: 62.5%;">N: BofA BLK DWS GS MS</div>
+            </div>
+            <div class="consensus-legend">
+                <span><strong>Sobreponderar (3):</strong> AMU, CITI, JPM</span>
+                <span><strong>Neutral (5):</strong> BofA, BLK, DWS, GS, MS</span>
+                <span><strong>Infraponderar (0):</strong> -</span>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="column col-opps">
+                <h3>Catalizadores Positivos</h3>
+                <ul>
+                    <li>
+                        <span class="icon">💲</span>
+                        <strong>Dólar y Tasas:</strong> Un USD más débil y el ciclo de recortes de tasas de la Fed son vientos de cola históricos para esta clase de activos. <span class="pill">JPM</span> <span class="pill">AMU</span> <span class="pill">MS</span>
+                    </li>
+                    <li>
+                        <span class="icon">🏭</span>
+                        <strong>Supply Chain Tech:</strong> La cadena de suministro tecnológica en Asia sigue beneficiándose estructuralmente de la IA. <span class="pill">MS</span> <span class="pill">BofA</span>
+                    </li>
+                    <li>
+                        <span class="icon">📉</span>
+                        <strong>Infraposicionamiento:</strong> La región está barata y con baja tenencia en carteras globales, lo que sugiere potencial de flujos de entrada. <span class="pill">JPM</span> <span class="pill">CITI</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="column col-risks">
+                <h3>Riesgos Clave</h3>
+                <ul>
+                    <li>
+                        <span class="icon">🚢</span>
+                        <strong>Guerra Comercial:</strong> La amenaza de aranceles de EE.UU. y tensiones geopolíticas son el mayor riesgo para el crecimiento exportador. <span class="pill">AMU</span> <span class="pill">DWS</span> <span class="pill">BLK</span>
+                    </li>
+                    <li>
+                        <span class="icon">≠</span>
+                        <strong>Dispersión:</strong> Alta divergencia entre países; se requiere gestión activa selectiva (historias idiosincrásicas) en lugar de comprar el índice. <span class="pill">AMU</span> <span class="pill">BofA</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-grid">
+        <div class="card">
+            <div class="section-header">
+                <img src="https://flagcdn.com/w80/cn.png" alt="China Flag">
+                <h2>China</h2>
+            </div>
+            <div class="consensus-wrapper">
+                <div class="consensus-bar">
+                    <div class="bar-segment bar-ow" style="width: 40%;">OW: CITI DWS</div>
+                    <div class="bar-segment bar-n" style="width: 60%;">N: AMU BLK JPM</div>
+                </div>
+                <div class="consensus-legend">
+                    <span><strong>Consenso:</strong> Mixto / Cauteloso</span>
+                </div>
+            </div>
+            <ul>
+                <li>
+                    <span class="icon">🏛️</span>
+                    <strong>Estímulo:</strong> Expectativa de apoyo continuo del gobierno y liquidez doméstica fluyendo hacia acciones. <span class="pill">JPM</span> <span class="pill">CITI</span> <span class="pill">DWS</span>
+                </li>
+                <li>
+                    <span class="icon">📉</span>
+                    <strong>Valor:</strong> Oportunidades en tecnología infravalorada vs pares de EE.UU. <span class="pill">CITI</span> <span class="pill">JPM</span>
+                </li>
+                <li style="border-top: 1px dashed #ccc; padding-top: 10px; margin-top: 10px;">
+                    <span class="icon">⚠️</span>
+                    <strong>Riesgo:</strong> Problemas estructurales inmobiliarios y consumo débil. Incertidumbre arancelaria. <span class="pill">AMU</span> <span class="pill">BofA</span> <span class="pill">BLK</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <div class="section-header">
+                <img src="https://flagcdn.com/w80/in.png" alt="India Flag">
+                <h2>India</h2>
+            </div>
+            <div class="consensus-wrapper">
+                <div class="consensus-bar">
+                    <div class="bar-segment bar-ow" style="width: 100%;">OW: AMU JPM</div>
+                </div>
+                <div class="consensus-legend">
+                    <span><strong>Consenso:</strong> Positivo (Donde hay cobertura)</span>
+                </div>
+            </div>
+            <ul>
+                <li>
+                    <span class="icon">🚀</span>
+                    <strong>Crecimiento Líder:</strong> Proyección de mayor crecimiento del PIB global para 2025, impulsado por demanda interna y demografía. <span class="pill">JPM</span> <span class="pill">AMU</span> <span class="pill">DWS</span>
+                </li>
+                <li>
+                    <span class="icon">💰</span>
+                    <strong>Flujos:</strong> Liquidez interna en máximos y caída de inflación apoyan la tesis de inversión estructural. <span class="pill">AMU</span> <span class="pill">JPM</span>
+                </li>
+                <li style="border-top: 1px dashed #ccc; padding-top: 10px; margin-top: 10px;">
+                    <span class="icon">⚠️</span>
+                    <strong>Riesgo:</strong> Valoraciones elevadas pueden limitar el potencial a corto plazo. <span class="pill">AMU</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
